@@ -1,0 +1,199 @@
+.manage-categories-page {
+    padding: 30px;
+}
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.page-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Add Category Card */
+.add-category-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.add-category-card h2 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.add-category-form {
+    display: flex;
+    gap: 15px;
+}
+
+.add-category-form input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.add-category-form input:focus {
+    border-color: #FFD700;
+}
+
+.btn-add {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: #FFD700;
+    color: #000;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-add:hover {
+    background: #FFC700;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+/* Categories Grid */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.category-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+
+.category-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Edit Mode */
+.edit-mode {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.edit-mode input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #FFD700;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+}
+
+.edit-actions {
+    display: flex;
+    gap: 6px;
+}
+
+/* Icon Buttons */
+.icon-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.icon-btn.edit {
+    background: #E3F2FD;
+    color: #1976D2;
+}
+
+.icon-btn.edit:hover {
+    background: #1976D2;
+    color: white;
+}
+
+.icon-btn.delete {
+    background: #FFEBEE;
+    color: #C62828;
+}
+
+.icon-btn.delete:hover {
+    background: #C62828;
+    color: white;
+}
+
+.icon-btn.save {
+    background: #E8F5E9;
+    color: #2E7D32;
+}
+
+.icon-btn.save:hover {
+    background: #2E7D32;
+    color: white;
+}
+
+.icon-btn.cancel {
+    background: #FFF3E0;
+    color: #E65100;
+}
+
+.icon-btn.cancel:hover {
+    background: #E65100;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .manage-categories-page {
+        padding: 15px;
+    }
+
+    .add-category-form {
+        flex-direction: column;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+}

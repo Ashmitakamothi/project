@@ -1,0 +1,373 @@
+.admin-settings-page {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Header */
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    font-weight: 900;
+    color: #1a1a1a;
+    letter-spacing: -1px;
+}
+
+.page-header p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* Form Layout */
+.settings-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+    margin-bottom: 100px;
+    /* Space for sticky actions */
+}
+
+/* Cards */
+.settings-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid #f0f0f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.settings-card:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.settings-card h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #f0f0f0;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #1a1a1a;
+    background: #fdfdfd;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #FFD700;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(255, 215, 0, 0.15);
+    outline: none;
+}
+
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Logo Upload */
+.logo-upload-section {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.logo-preview-box {
+    width: 160px;
+    height: 160px;
+    border: 2px dashed #e0e0e0;
+    border-radius: 16px;
+    background: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.preview-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.logo-preview-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.remove-logo {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(216, 0, 0, 0.9);
+    color: white;
+    border: none;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.preview-container:hover .remove-logo {
+    opacity: 1;
+}
+
+.custom-file-upload {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.custom-file-upload input[type="file"] {
+    display: none;
+}
+
+.file-btn {
+    background: #1a1a1a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.file-btn:hover {
+    background: #333;
+}
+
+.file-name {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Theme Appearance */
+.color-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.color-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f8f8f8;
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 2px solid #f0f0f0;
+}
+
+.color-picker {
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: none;
+}
+
+.color-picker::-webkit-color-swatch {
+    border: none;
+    border-radius: 8px;
+}
+
+.color-hex-input {
+    flex: 1;
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.btn-reset {
+    width: 100%;
+    padding: 12px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    color: #444;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: all 0.2s;
+}
+
+.btn-reset:hover {
+    background: #e5e5e5;
+    color: #000;
+}
+
+/* Theme Preview V2 */
+.theme-preview-v2 {
+    margin-top: 25px;
+}
+
+.preview-ui {
+    width: 100%;
+    height: 120px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.ui-header {
+    height: 20px;
+    width: 100%;
+}
+
+.ui-nav {
+    height: 12px;
+    width: 100%;
+    opacity: 0.8;
+}
+
+.ui-content {
+    padding: 15px;
+}
+
+.ui-line {
+    height: 6px;
+    background: #eee;
+    margin-bottom: 8px;
+    border-radius: 3px;
+    width: 80%;
+}
+
+.ui-line.accent {
+    width: 40%;
+}
+
+/* Sticky Actions Bar */
+.sticky-actions {
+    position: fixed;
+    bottom: 0;
+    left: 260px;
+    /* Sidebar width */
+    right: 0;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    border-top: 1px solid #eee;
+    padding: 20px 40px;
+    z-index: 100;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.actions-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-save {
+    background: #FFD700;
+    color: #000;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+}
+
+.btn-save:hover {
+    background: #FFC700;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 15px 25px rgba(255, 215, 0, 0.3);
+}
+
+.save-message {
+    color: #2e7d32;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+/* Resposiveness */
+@media (max-width: 1100px) {
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .sticky-actions {
+        left: 0;
+    }
+
+    .logo-upload-section {
+        flex-direction: column;
+    }
+
+    .logo-preview-box {
+        width: 100%;
+    }
+
+    .form-grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

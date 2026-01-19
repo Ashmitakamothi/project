@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@100;400;700;900&display=swap');
+
+:root {
+  --primary-yellow: #FFD700;
+  --primary-red: #E30613;
+  --primary-deep-red: #D80000;
+  --accent-color: #FFA500;
+  --bg-white: #FFFFFF;
+  --bg-grey: #f4f4f4;
+  --text-black: #000000;
+  --text-grey: #666666;
+  --nav-height: 48px;
+  --max-width: 1200px;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans Devanagari', 'Mukta', 'Outfit', sans-serif;
+  background-color: var(--bg-grey);
+  color: var(--text-black);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-grey);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}

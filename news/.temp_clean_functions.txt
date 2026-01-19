@@ -1,0 +1,90 @@
+    const addCategory = async (name) => {
+        if (categories.find(cat => cat.name === name)) return;
+        try {
+            const response = await categoriesAPI.create({ name });
+            setCategories([...categories, { id: response.data._id, name: response.data.name }]);
+        } catch (error) {
+            console.error('Error adding category:', error);
+            alert('Failed to add category. Please check your connection.');
+        }
+    };
+
+    const updateSettings = async (newSettings) => {
+        try {
+            await settingsAPI.update(newSettings);
+            setSettings(newSettings);
+        } catch (error) {
+            console.error('Error updating settings:', error);
+            alert('Failed to update settings. Please check your connection.');
+        }
+    };
+
+    const addVideo = async (video) => {
+        try {
+            const response = await videosAPI.create(video);
+            setVideos([response.data, ...videos]);
+        } catch (error) {
+            console.error('Error adding video:', error);
+            alert('Failed to add video. Please check your connection.');
+        }
+    };
+
+    const deleteVideo = async (id) => {
+        try {
+            await videosAPI.delete(id);
+            setVideos(videos.filter(v => v.id !== id));
+        } catch (error) {
+            console.error('Error deleting video:', error);
+            alert('Failed to delete video. Please check your connection.');
+        }
+    };
+
+    const addAd = async (ad) => {
+        try {
+            const response = await adsAPI.create(ad);
+            setAds([response.data, ...ads]);
+        } catch (error) {
+            console.error('Error adding ad:', error);
+            alert('Failed to add ad. Please check your connection.');
+        }
+    };
+
+    const updateAd = async (id, updatedData) => {
+        try {
+            const response = await adsAPI.update(id, updatedData);
+            setAds(ads.map(ad => ad.id === id ? { ...response.data, id: response.data._id } : ad));
+        } catch (error) {
+            console.error('Error updating ad:', error);
+            alert('Failed to update ad. Please check your connection.');
+        }
+    };
+
+    const deleteAd = async (id) => {
+        try {
+            await adsAPI.delete(id);
+            setAds(ads.filter(a => a.id !== id));
+        } catch (error) {
+            console.error('Error deleting ad:', error);
+            alert('Failed to delete ad. Please check your connection.');
+        }
+    };
+
+    const addBulletin = async (bulletin) => {
+        try {
+            const response = await bulletinsAPI.create(bulletin);
+            setBulletins([response.data, ...bulletins]);
+        } catch (error) {
+            console.error('Error adding bulletin:', error);
+            alert('Failed to add bulletin. Please check your connection.');
+        }
+    };
+
+    const deleteBulletin = async (id) => {
+        try {
+            await bulletinsAPI.delete(id);
+            setBulletins(bulletins.filter(b => b.id !== id));
+        } catch (error) {
+            console.error('Error deleting bulletin:', error);
+            alert('Failed to delete bulletin. Please check your connection.');
+        }
+    };
